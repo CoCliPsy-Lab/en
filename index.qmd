@@ -1,0 +1,11 @@
+---
+title: "Welcome to the Computational Clinical Psychology Lab"
+---
+
+<img src="images/logo.jpg" width="300px">
+
+The Computational Clinical Psychology Lab conducts research on the mechanisms of depression and anxiety, research on the mechanisms of action of cognitive behavioral therapy, and research on open science.
+
+
+
+

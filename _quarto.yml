@@ -1,0 +1,48 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Computational Clinical Psychology Lab"
+  favicon: images/favicon.ico
+  navbar:
+    logo: images/favicon.ico
+    background: primary
+    search: true
+    sticky: true
+    left:
+      - href: index.qmd
+        text: Home
+      - href: members.qmd
+        text: Members
+      - href: research.qmd
+        text: Research
+      - href: articles.qmd
+        text: "Journal Articles"
+      - href: presentations.qmd
+        text: "Conference Presentation"
+      - href: "https://coclipsy-lab.github.io/jp/"
+        text: Japanese
+    right:
+      - icon: github
+        href: https://github.com/CoCliPsy-Lab
+      - icon: twitter
+        href: https://x.com/KunisatoY
+  page-footer:
+    left: "© 2026 CoCliPsy-Lab"
+    center: "Computational Clinical Psychology Lab"
+    right: 
+      - icon: envelope
+        href: https://forms.gle/2xjkn98rzqiPsq1Y6
+
+format:
+  html:
+    theme:
+      light: [flatly, custom.scss]
+      dark: [solar, custom.scss]
+    css: styles.css
+    toc: true
+    toc-title: " "
+    code-fold: true
+    mainfont: "Inter, system-ui, -apple-system, sans-serif"
+    smooth-scroll: true
